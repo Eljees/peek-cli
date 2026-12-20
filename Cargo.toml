@@ -1,0 +1,16 @@
+[package]
+name = "peek-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Fuzzy file finder with live preview"
+license = "MIT"
+repository = "https://github.com/church8wlu/peek-cli"
+readme = "README.md"
+
+[[bin]]
+name = "peek"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+strip = true
